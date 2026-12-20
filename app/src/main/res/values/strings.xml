@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">RAM ROJMEL</string>
+    <string name="unlock_title">Unlock RAM ROJMEL</string>
+    <string name="unlock_subtitle">Verify fingerprint, face, or PIN</string>
+    <string name="unlock_btn">Unlock Now</string>
+    <string name="tab_rojmel">Rojmel</string>
+    <string name="tab_accounts">Wallets &amp; Loans</string>
+    <string name="tab_settings">Backup &amp; Settings</string>
+    <string name="budget_vs_spending">Monthly Budget vs. Spending</string>
+    <string name="income">Income (Jama)</string>
+    <string name="expense">Expense (Udhar)</string>
+    <string name="add_entry">Add Rojmel Entry</string>
+    <string name="voice_hint">Tap mic &amp; speak (e.g. 250 tea)</string>
+    <string name="amount">Amount</string>
+    <string name="category">Category</string>
+    <string name="note">Note / Details</string>
+    <string name="save">Save Entry</string>
+    <string name="wallets">Wallets &amp; Banks</string>
+    <string name="loans">Personal Loans (Lent / Borrowed)</string>
+    <string name="chit_funds">Savings Circles (Chit / Bhishi)</string>
+    <string name="export_backup">Export Encrypted Backup (.rojmel)</string>
+    <string name="import_backup">Restore Encrypted Backup</string>
+    <string name="wifi_sync">Local Wi-Fi P2P Sync</string>
+    <string name="currency">Default Currency</string>
+</resources>

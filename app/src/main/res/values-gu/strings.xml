@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">રામ રોજમેળ</string>
+    <string name="unlock_title">રામ રોજમેળ ખોલો</string>
+    <string name="unlock_subtitle">ફિંગરપ્રિન્ટ, ફેસ અથવા પિનથી અનલોક કરો</string>
+    <string name="unlock_btn">અનલોક કરો</string>
+    <string name="tab_rojmel">રોજમેળ</string>
+    <string name="tab_accounts">ખાતા અને ઉધાર</string>
+    <string name="tab_settings">બેકઅપ અને સેટિંગ્સ</string>
+    <string name="budget_vs_spending">માસિક બજેટ અને ખર્ચ</string>
+    <string name="income">આવક (જમા)</string>
+    <string name="expense">ખર્ચ (ઉધાર)</string>
+    <string name="add_entry">નવી એન્ટ્રી ઉમેરો</string>
+    <string name="voice_hint">માઈક દબાવી બોલો (દા.ત. ૨૫૦ ચા પાણી)</string>
+    <string name="amount">રકમ</string>
+    <string name="category">કેટેગરી</string>
+    <string name="note">વિગત / નોંધ</string>
+    <string name="save">સેવ કરો</string>
+    <string name="wallets">બેંક ખાતા અને રોકડ</string>
+    <string name="loans">વ્યક્તિગત લેણા-દેણા (ઉધાર)</string>
+    <string name="chit_funds">બચત મંડળ / ભીસી</string>
+    <string name="export_backup">એન્ક્રિપ્ટેડ બેકઅપ સેવ કરો (.rojmel)</string>
+    <string name="import_backup">બેકઅપ પાછો મેળવો</string>
+    <string name="wifi_sync">લોકલ Wi-Fi P2P સિંક</string>
+    <string name="currency">મુખ્ય ચલણ (Currency)</string>
+</resources>
